@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ob-havo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+</head>
+
+<style>
+    .install-btn {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: red;
+        color: white;
+    }
+</style>
+
+<body>
+
+
+    <form action="">
+        <input type="text" placeholder="search City">
+        <button type="submit">Search</button>
+    </form>
+
+    <button id="installBtn" class="install-btn" style="display:none">Download App</button>
+
+    <div class="card">
+        <h1 class="cityName"></h1>
+        <p class="temperature"></p>
+        <img class="img" src="" alt="">
+    </div>
+
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
